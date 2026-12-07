@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROBLOX PP — AI Control Center</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">2K</span><div><b>ROBLOX PP</b><small>AI CONTROL CENTER</small></div></div>
+      <button class="new-chat" id="newChat">＋ แชตใหม่</button>
+      <div class="side-label">WORKSPACE</div>
+      <div class="side-item active">◈ AI Chat</div>
+      <div class="side-item">⌁ Roblox Bridge <span class="tag">ยังไม่เชื่อม</span></div>
+      <div class="side-item">⚙ ตั้งค่า</div>
+      <div class="side-bottom"><span class="dot" id="statusDot"></span><span id="statusText">กำลังตรวจสอบเซิร์ฟเวอร์…</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">WORKSPACE / CHAT</span><h1>AI Assistant</h1></div><div class="model-wrap"><label for="model">MODEL</label><select id="model"><option value="deepseek-v4.1-flash-1017">DeepSeek V4.1 Flash</option></select></div></header>
+      <section class="chat-area">
+        <div class="welcome" id="welcome"><div class="orb">✦</div><h2>พร้อมช่วยคุณทำงานกับ Roblox</h2><p>เริ่มต้นด้วยการพิมพ์ข้อความด้านล่าง</p><div class="suggestions"><button data-prompt="ช่วยอธิบายระบบ Roblox Lua ให้หน่อย">อธิบาย Roblox Lua</button><button data-prompt="ช่วยตรวจสอบโค้ด Lua ของฉัน">ตรวจสอบโค้ด Lua</button><button data-prompt="ช่วยวางแผนระบบ Roblox ที่ได้รับอนุญาต">วางแผนระบบ Roblox</button></div></div>
+        <div id="messages" class="messages"></div>
+      </section>
+      <form id="chatForm" class="composer">
+        <textarea id="prompt" rows="1" placeholder="ส่งข้อความถึง ROBLOX PP AI..." required></textarea>
+        <div class="composer-foot"><span>AI response ผ่าน backend ที่เก็บ token ไว้ฝั่งเซิร์ฟเวอร์</span><button id="send" type="submit">ส่งข้อความ <span>➤</span></button></div>
+      </form>
+      <p class="disclaimer">ROBLOX PP เป็นโปรเจกต์ส่วนตัว • การเชื่อมต่อ Roblox client ต้องตั้งค่าและได้รับอนุญาตจากเจ้าของระบบแยกต่างหาก</p>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

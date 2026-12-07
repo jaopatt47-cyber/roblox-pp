@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: roblox-pp
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: ZEIN_API_URL
+        value: https://ai.zeinstore.xyz/api/chat
+      - key: ZEIN_MODEL
+        value: deepseek-v4.1-flash-1017
+      - key: ZEIN_API_TOKEN
+        sync: false
